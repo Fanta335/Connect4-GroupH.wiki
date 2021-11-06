@@ -18,6 +18,7 @@ npm install prettier@2.3.0 eslint@7.26.0 eslint-config-prettier@8.3.0 eslint-plu
 ## 手順
 
 ## 事前準備
+
 ```bash
 npm install
 export PATH=$PATH:./node_modules/.bin
@@ -25,12 +26,14 @@ export PATH=$PATH:./node_modules/.bin
 
 ## Linter, Prettierの実行
 
-- コードを書いている最中に確認したい場合
+- コードを書いている最中の確認
+
     ```bash
     npm run fix
    ```
 
 - コミット時の確認
+
     huskyの機能で自動で実行されます。ここでエラーが出ると、commitできません。
 
     `export PATH=$PATH:./node_modules/.bin`は、prettierコマンドを実行できるようにするために、PATHを通しています。
