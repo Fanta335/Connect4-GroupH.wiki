@@ -37,6 +37,8 @@ export PATH=$PATH:./node_modules/.bin
 
 ## トラブルシューティング
 
+- husky使うには、nodeのバージョンが10以上である必要があります。
+
 - コミット時に、huskyがうまく起動しない場合は、`prettier`のコマンドのパスが通っているか確認してください。
 
     ```bash
