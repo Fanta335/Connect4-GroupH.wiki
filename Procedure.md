@@ -5,11 +5,12 @@
 - eslint（lintツール）
 - eslint-config-prettier（ES Lintのコード整形ルールを全て無効にする）
 - eslint-plugin-react（React用のES Lint）
+- eslint-plugin-react-hooks（React Hook用のES Lint）
 - husky（gitのcommit時等に処理をhookできるようにする）
 - lint-statged（commit時の処理の際にgitにstagingされたものだけをlintする）
 
 ```bash
-npm install prettier@2.3.0 eslint@7.26.0 eslint-config-prettier@8.3.0 eslint-plugin-react@7.26.1 husky@6.0.0 lint-staged@11.0.0 --save-dev
+npm install prettier@2.3.0 eslint@7.26.0 eslint-config-prettier@8.3.0 eslint-plugin-react@7.26.1 eslint-plugin-react-hooks@4.2.0 husky@6.0.0 lint-staged@11.0.0 --save-dev
 ```
 
 ## インストールするVSCodeパッケージ
